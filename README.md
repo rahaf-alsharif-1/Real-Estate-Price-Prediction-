@@ -10,3 +10,6 @@ An interactive Web Application built using **Streamlit** and **Scikit-Learn** to
 1. Install dependencies:
    ```bash
    pip install streamlit sklearn pandas numpy matplotlib seaborn
+2. Run the app:
+   ```bash
+   python -m streamlit run app.py
